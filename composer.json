@@ -23,6 +23,9 @@
         "laravel": {
             "providers": [
                 "Agenciafmd\\Faqs\\Providers\\FaqServiceProvider"
+            ],
+            "filament-admix-plugins": [
+                "Agenciafmd\\Faqs\\FaqsPlugin"
             ]
         }
     }

@@ -46,19 +46,9 @@ php artisan db:seed --class="Agenciafmd\Faqs\Database\Seeders\FaqSeeder"
 
 ## Ativando no painel
 
-O pacote inclui o plugin `FaqsPlugin`, que registra o `FaqResource`. Adicione-o na config do Admix `config/filament-admix.php`:
+O pacote inclui o plugin `FaqsPlugin`, que registra o `FaqResource`. Ele é registrado no painel automaticamente ao instalar o pacote, pelo `extra.laravel.filament-admix-plugins` do `composer.json`, então não é preciso adicioná-lo em `config/filament-admix.php`.
 
-```php
-use Agenciafmd\Faqs\FaqsPlugin;
-
-return [
-    'plugins' => [
-        FaqsPlugin::class,
-    ],
-];
-```
-
-Após isso, o menu **Perguntas frequentes** aparecerá no painel, com as páginas de Listar, Criar e Editar.
+Com o pacote instalado, o menu **Perguntas frequentes** aparecerá no painel, com as páginas de Listar, Criar e Editar.
 
 ## Configuração
 
