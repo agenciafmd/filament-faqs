@@ -26,7 +26,13 @@
             ],
             "filament-admix-plugins": [
                 "Agenciafmd\\Faqs\\FaqsPlugin"
+            ],
+            "axon-tools": [
+                "Agenciafmd\\Faqs\\Axon\\FaqTools"
             ]
         }
+    },
+    "suggest": {
+        "agenciafmd/filament-axon": "Publica o CRUD de perguntas frequentes no agente do admix."
     }
 }
