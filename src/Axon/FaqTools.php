@@ -28,7 +28,7 @@ final class FaqTools extends ResourceTools
         return [
             'name' => ['type' => 'string', 'title' => __('Name'), 'description' => 'A pergunta.', 'minLength' => 3, 'maxLength' => 255],
             'description' => ['type' => 'string', 'title' => __('Description'), 'description' => 'A resposta, em HTML (p, ul, ol, a, strong, em).'],
-            'is_active' => ['type' => 'boolean', 'title' => __('Active')],
+            'is_active' => ['type' => 'boolean', 'title' => __('Is active')],
         ];
     }
 
