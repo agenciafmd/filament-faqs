@@ -7,6 +7,7 @@ namespace Agenciafmd\Faqs\Database\Seeders;
 use Agenciafmd\Faqs\Database\Factories\FaqFactory;
 use Agenciafmd\Faqs\Models\Faq;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 final class FaqSeeder extends Seeder
 {
@@ -15,8 +16,8 @@ final class FaqSeeder extends Seeder
         Faq::query()
             ->truncate();
 
-        FaqFactory::new()
+        DB::transaction(static fn () => FaqFactory::new()
             ->count(50)
-            ->create();
+            ->create());
     }
 }
